@@ -1,0 +1,24 @@
+# Submission zips
+*.zip
+
+# Large trained models (over GitHub's 100 MB limit)
+mlp*.joblib
+
+# Large datasets (download separately)
+hw4/twenty+newsgroups/
+
+# Windows download markers
+*Zone.Identifier
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets and environments
+.env
+venv/
+.venv/
+
+# Mac junk
+.DS_Store
